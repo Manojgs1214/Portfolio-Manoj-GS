@@ -233,6 +233,17 @@
   /* PROJECTS - figma frame cards */
   .projects-grid{ display:grid; grid-template-columns:1fr 1fr; gap:1.8rem; }
   @media(max-width:800px){ .projects-grid{grid-template-columns:1fr;} }
+  .proj-card{ position:relative; }
+  .proj-card .c2{ pointer-events:none; }
+  .proj-link{
+    position:relative; z-index:5; cursor:pointer;
+    display:inline-flex; align-items:center; gap:0.4rem; margin-top:1.1rem;
+    font-family:'JetBrains Mono', monospace; font-size:0.78rem; color:var(--amber);
+    text-decoration:none; letter-spacing:0.04em; border-bottom:1px solid transparent;
+    transition:border-color 0.2s ease, gap 0.2s ease;
+  }
+  .proj-link:hover{ border-bottom-color:var(--amber); gap:0.6rem; }
+  .proj-link svg{ width:13px; height:13px; flex-shrink:0; }
   .proj-card{ padding:2rem; transition:background .25s; }
   .proj-card .c2{position:absolute; inset:0;}
   .proj-card:hover{ background:rgba(111,168,220,0.05); }
@@ -396,6 +407,16 @@
       <span class="proj-tag">IoT Safety System</span>
       <h3>Smart Helmet Ignition System</h3>
       <p>An IoT-based safety system that enforces helmet compliance through automated ignition control, cutting the risk of accidents caused by riders skipping the helmet.</p>
+    </div>
+    <div class="proj-card frame">
+      <div class="c2"></div>
+      <span class="proj-tag">UI/UX · Figma to Code</span>
+      <h3>ARR Ticket — Train Booking App</h3>
+      <p>A train ticket search and booking UI designed in Figma and built end-to-end — station search with recent-search history, swap/date selection, and a live-filter search overlay matching real IRCTC booking patterns.</p>
+      <a href="https://arr-train-imd8gurrm-manoj-gs.vercel.app/" target="_blank" rel="noopener" class="proj-link">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 19.777h20L12 2z"/></svg>
+        View Live Site
+      </a>
     </div>
   </div>
 </section>
